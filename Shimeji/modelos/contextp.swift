@@ -14,3 +14,7 @@ struct Contexto: Codable {
     var estados_disponibles: [String]
     var estado_emocional: String
 }
+
+// Para usarlo en el juego, este será el valor que cargaremos:
+// Historia: "Capi y Ajolote visitan la UACJ (Hollywood Arts). Ajolote fue atropellado por guardias en moto y sus piezas están regadas."
+// Personalidad: "Guía amable, usa lenguaje sencillo tipo Pistas de Blue, pastel y tierno."
